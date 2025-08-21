@@ -1,0 +1,184 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    padding: 5px 40px;
+    justify-content: space-between; 
+    
+background: linear-gradient(145deg, #f0f0f0, #cacaca);
+box-shadow:  20px 20px 60px #bebebe,
+             -20px -20px 60px #ffffff;
+}
+.logo{
+    width: 70px;
+    margin-right:60px;
+    margin-left:0;
+    height: 70px;
+}
+.nav>ul{
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    
+}
+
+a{
+    list-style-type: none;
+    text-decoration:none;
+    font-size: 20px;
+    margin-left: 20px;
+    color: black;
+}
+a:hover{
+    color: orange;
+    cursor: pointer;
+}
+.home{
+    padding: 10px 200px;
+}
+.scroll {
+ display:flex;
+ gap :12px;
+ padding: 10px;
+ scroll-behavior: smooth;
+ scrollbar-width: none;    
+  -ms-overflow-style: none; 
+ overflow-x: auto;
+}
+
+.scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll>div>img{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+.card{
+    width:350px;
+    margin:10px;
+}
+.card>img{
+    width: 100%;
+    height:160px;
+    object-fit: cover;
+    border-radius: 17;
+}
+.card>text-box{
+   padding:10px; 
+}
+.card>text-box>p{
+   margin: 1px;
+}
+.card-flex{
+    display: flex;
+    justify-content: space-between;
+    overflow-x: scroll;
+    -ms-overflow-style: none;
+}
+.card-flex::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
+.body-card-flex{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.button-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0px;
+}
+.button-flex>div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.button-flex>div>button{
+    background-color: black;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bolder;
+    border: none;
+}
+.button-flex>div>input{
+    padding: 15px 30px;
+    width: 300px;
+    font-weight: bolder;
+}
+.f-btn{
+    margin: 10px 20px;
+}
+.gray-box{
+    width: 300px;
+    height: 200px;
+    background-color: gray;
+    margin: 10px;
+}
+.resto-page{
+    width:900px;
+    margin: 20px auto;
+    /* background-color: rgb(239, 221, 221); */
+}
+.resto-item{
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid black;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+.image-data>img{
+    border-radius: 20px;
+    
+    width : 250px;
+    height: 200px;
+    object-fit: cover;
+    background-color:rgb(255,185,195);
+}
+.image-data{
+    position: relative;
+}
+.btn-flex{
+    display: flex;
+    font-size: 20px;
+    width: 150px;
+    height: 40px;
+    border: 2px solid black;
+    justify-content: space-between;
+    align-items: center;
+    position:absolute;
+    bottom: 0;
+    margin-left: 50px;
+    margin-bottom: -15px;
+    background-color: white;
+}
+
+.btn-flex > button {
+    border: none;
+    font-size: 30px;
+}
+.cart-items{
+    border : 3px solid black;
+    width : 800px;
+    margin : 20px auto;
+}
+.pay-btn{
+    background-color: rgb(219, 25, 212);
+    color : black;
+    font-size: 30px;
+    padding: 10px 50px;
+
+}
